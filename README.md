@@ -53,6 +53,14 @@ Turns the **whole GTA V map into web map tiles**, straight from the game files o
 
 - [**Deformation-Addon**](https://github.com/Ty4a925/Deformation-Addon/pull/2): added the French translation (merged). A Garry's Mod addon in Lua, where it all started for me.
 
+## Other projects
+
+More open source repositories I share. Click a logo to open it.
+
+<p>
+  <a href="https://github.com/BuuDevOff/Serein-Stereo"><img alt="Serein-Stereo: Serein with stereo call audio and libopus 1.6.1" title="Serein-Stereo" src="assets/serein-stereo.png" width="96"></a>
+</p>
+
 ## Selected private work
 
 Most of my day-to-day work lives in private repositories, built for teams and communities. A few highlights:
