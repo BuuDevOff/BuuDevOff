@@ -68,14 +68,14 @@ Renders the GTA V map into web map tiles from the game files on disk, with a Fiv
 ## Tech stack
 
 <p align="center">
-  <img alt="Rust" src="https://img.shields.io/badge/Rust-16121f?style=for-the-badge&logo=rust&logoColor=white">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-16121f?style=for-the-badge&logo=typescript&logoColor=white">
+  <img alt="C#" src="https://img.shields.io/badge/C%23-16121f?style=for-the-badge&logo=dotnet&logoColor=white">
   <img alt="Go" src="https://img.shields.io/badge/Go-16121f?style=for-the-badge&logo=go&logoColor=white">
   <img alt="Lua" src="https://img.shields.io/badge/Lua-16121f?style=for-the-badge&logo=lua&logoColor=white">
-  <img alt="C#" src="https://img.shields.io/badge/C%23-16121f?style=for-the-badge&logo=dotnet&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-16121f?style=for-the-badge&logo=python&logoColor=white">
   <img alt="PHP" src="https://img.shields.io/badge/PHP-16121f?style=for-the-badge&logo=php&logoColor=white">
   <img alt="Java" src="https://img.shields.io/badge/Java-16121f?style=for-the-badge&logo=openjdk&logoColor=white">
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-16121f?style=for-the-badge&logo=rust&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-16121f?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-16121f?style=for-the-badge&logo=typescript&logoColor=white">
 </p>
 
 ## GitHub activity
