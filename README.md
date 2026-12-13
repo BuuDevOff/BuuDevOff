@@ -12,34 +12,32 @@
 
 ## About me
 
-I'm **Buu** (BuuDevOff), an IT enthusiast and software developer / architect. I wrote my first lines of code at **7**, making games in Lua and JavaScript on Garry's Mod, and never stopped. Today I build **fast native tools in Rust** and **full-stack web platforms in TypeScript**, often for gaming communities.
+I'm Buu, a software developer and architect. I started coding at 7, making Garry's Mod games in Lua and JavaScript. Now I mostly write native tools in Rust and web platforms in TypeScript.
 
-- 🦀 **Now:** shipping [BTMS](https://github.com/BuuDevOff/BTMS) and building **BuuDevOff.fr**, my own platform, in Rust and Next.js
-- 🧠 **Into:** clean architecture, real-time systems, GPU rendering and local AI (LLMs, RAG, MCP)
-- 📚 **Learning daily:** IT, code and project management
-- 🎮 **Off-screen:** gaming and exploring new places
+- Working on: [Open Record](https://github.com/BuuDevOff/OpenRecord) and BuuDevOff.fr
+- Interested in: software architecture, real-time systems, GPU rendering, local LLMs
+- Outside of code: games and travel
 
-## Featured open source
+## Projects
 
-### 🔍 [BUIT](https://github.com/BuuDevOff/buit) · Buu Undercover Intelligence Toolkit
+### [Open Record](https://github.com/BuuDevOff/OpenRecord)
 
-<a href="https://github.com/BuuDevOff/buit"><img alt="BUIT, Buu Undercover Intelligence Toolkit" src="assets/buit.jpg" width="100%"></a>
+<a href="https://github.com/BuuDevOff/OpenRecord"><img alt="Open Record" src="assets/openrecord.jpg" width="100%"></a>
 
-A fast **OSINT toolkit written in Rust** for security researchers. More than 25 reconnaissance modules (username and email lookups, subdomain enumeration, IP analysis and more) in a single command-line tool, released for Windows, macOS and Linux.
+A streaming and recording app written in Rust with GPUI, for Windows, Linux and macOS. It is in pre-alpha and runs on Windows 11 for now: scenes and sources, screen recording to MP4 with NVENC, and recovery of recordings cut short by a crash. Going live, the audio mixer and Linux and macOS support are in progress.
 
 <p>
-  <a href="https://github.com/BuuDevOff/buit/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/BuuDevOff/buit?style=flat-square&logo=github&label=stars&color=FF2E88&labelColor=16121f"></a>
-  <a href="https://github.com/BuuDevOff/buit/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/BuuDevOff/buit/total?style=flat-square&label=downloads&color=7C3AED&labelColor=16121f"></a>
-  <a href="https://github.com/BuuDevOff/buit/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/BuuDevOff/buit?style=flat-square&label=release&color=7C3AED&labelColor=16121f"></a>
+  <a href="https://github.com/BuuDevOff/OpenRecord/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/BuuDevOff/OpenRecord?style=flat-square&logo=github&label=stars&color=FF2E88&labelColor=16121f"></a>
+  <a href="https://github.com/BuuDevOff/OpenRecord/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/BuuDevOff/OpenRecord/ci.yml?branch=main&style=flat-square&label=CI&labelColor=16121f"></a>
+  <img alt="Status: pre-alpha" src="https://img.shields.io/badge/status-pre--alpha-7C3AED?style=flat-square&labelColor=16121f">
   <img alt="Rust" src="https://img.shields.io/badge/Rust-16121f?style=flat-square&logo=rust&logoColor=white">
-  <img alt="License: MIT" src="https://img.shields.io/github/license/BuuDevOff/buit?style=flat-square&color=16121f">
 </p>
 
-### 🗺️ [BTMS](https://github.com/BuuDevOff/BTMS) · Buu's Tiles Map Scanner
+### [BTMS](https://github.com/BuuDevOff/BTMS)
 
 <a href="https://github.com/BuuDevOff/BTMS"><img alt="BTMS, Buu's Tiles Map Scanner" src="assets/btms.jpg" width="100%"></a>
 
-Turns the **whole GTA V map into web map tiles**, straight from the game files on disk, with a FiveM server's unprotected map resources drawn on top. Offline and read-only, **GPU-accelerated through wgpu** (DirectX 12 or Vulkan) with a CPU fallback, re-renders only what changed, and writes a viewer page ready to upload. Comes with an installer and a local interface in 7 languages.
+Renders the GTA V map into web map tiles from the game files on disk, with a FiveM server's map resources drawn on top. Runs offline on the GPU through wgpu, with a CPU fallback, and writes a viewer page you can upload.
 
 <p>
   <a href="https://github.com/BuuDevOff/BTMS/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/BuuDevOff/BTMS?style=flat-square&label=release&color=FF2E88&labelColor=16121f"></a>
@@ -49,30 +47,23 @@ Turns the **whole GTA V map into web map tiles**, straight from the game files o
   <img alt="License: GPL-3.0" src="https://img.shields.io/github/license/BuuDevOff/BTMS?style=flat-square&color=16121f">
 </p>
 
-### 🤝 Contributions
+### Contributions
 
-- [**Deformation-Addon**](https://github.com/Ty4a925/Deformation-Addon/pull/2): added the French translation (merged). A Garry's Mod addon in Lua, where it all started for me.
+- [Deformation-Addon](https://github.com/Ty4a925/Deformation-Addon/pull/2): French translation (merged). A Garry's Mod addon in Lua.
 
 ## Other projects
 
-More open source repositories I share. Click a logo to open it.
-
 <p>
+  <a href="https://github.com/BuuDevOff/buit"><img alt="BUIT, Buu Undercover Intelligence Toolkit: an OSINT command-line tool in Rust" title="BUIT" src="assets/buit.png" width="96"></a>
   <a href="https://github.com/BuuDevOff/Serein-Stereo"><img alt="Serein-Stereo: Serein with stereo call audio and libopus 1.6.1" title="Serein-Stereo" src="assets/serein-stereo.png" width="96"></a>
 </p>
 
-## Selected private work
+## Private work
 
-Most of my day-to-day work lives in private repositories, built for teams and communities. A few highlights:
-
-- **Community platforms** · *2026 · 500+ commits*<br>
-  Two full-stack apps for Garry's Mod roleplay communities. React, Vite and Tailwind on the front end; Node and Express with binary RPC over WebSocket (MessagePack), Prisma, Discord OAuth2 and a Discord bot on the back end. The latest one adds a local LLM assistant (llama.cpp) with hybrid RAG, meeting transcription, an MCP server and Web Push.
-- **Multi-bot Discord manager** · *2024 – 2025 · 400+ commits*<br>
-  Runs many Discord bots from one place: TypeScript, discord.js 14, TypeORM and MySQL, AES-256 encrypted token storage, bitwise permissions, and an Angular 19 PWA dashboard.
-- **BuuDevOff.fr** · *2026 · in progress*<br>
-  My personal brand and agency platform: a Rust monorepo (axum, tokio) with a hexagonal core, an in-process event bus and SurrealDB live queries, a Next.js front end in English, French and Dutch, shipped with Docker Compose, Caddy and GitHub Actions.
-- **FiveM roleplay framework** · *2023*<br>
-  A custom TypeScript framework for a GTA V roleplay server.
+- **Community platforms** (2026, 500+ commits): two full-stack apps for Garry's Mod roleplay communities, in React, Node and Express with Prisma and Discord sign-in. The latest one has a local LLM assistant (llama.cpp) with RAG and an MCP server.
+- **Multi-bot Discord manager** (2024 to 2025, 400+ commits): runs many Discord bots from one place. TypeScript, discord.js, TypeORM, MySQL and an Angular dashboard.
+- **BuuDevOff.fr** (2026, in progress): my own site, in Rust (axum, SurrealDB) and Next.js.
+- **FiveM roleplay framework** (2023): a TypeScript framework for a GTA V roleplay server.
 
 ## Tech stack
 
@@ -131,10 +122,6 @@ Most of my day-to-day work lives in private repositories, built for teams and co
   </picture>
 </p>
 
----
-
 <p align="center">
-  If one of my tools helped you, a ⭐ on its repository goes a long way.
-  <br><br>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=BuuDevOff&label=Profile%20views&color=FF2E88&style=flat-square">
 </p>
