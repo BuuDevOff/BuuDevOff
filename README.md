@@ -88,13 +88,5 @@ Renders the GTA V map into web map tiles from the game files on disk, with a Fiv
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BuuDevOff/BuuDevOff/output/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BuuDevOff/BuuDevOff/output/snake-light.svg">
-    <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/BuuDevOff/BuuDevOff/output/snake-dark.svg" width="100%">
-  </picture>
-</p>
-
-<p align="center">
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=BuuDevOff&label=Profile%20views&color=FF2E88&style=flat-square">
 </p>
