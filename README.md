@@ -70,38 +70,11 @@ Renders the GTA V map into web map tiles from the game files on disk, with a Fiv
 <p align="center">
   <img alt="Rust" src="https://img.shields.io/badge/Rust-16121f?style=for-the-badge&logo=rust&logoColor=white">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-16121f?style=for-the-badge&logo=typescript&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-16121f?style=for-the-badge&logo=javascript&logoColor=white">
   <img alt="Lua" src="https://img.shields.io/badge/Lua-16121f?style=for-the-badge&logo=lua&logoColor=white">
   <img alt="C#" src="https://img.shields.io/badge/C%23-16121f?style=for-the-badge&logo=dotnet&logoColor=white">
   <img alt="Python" src="https://img.shields.io/badge/Python-16121f?style=for-the-badge&logo=python&logoColor=white">
   <img alt="PHP" src="https://img.shields.io/badge/PHP-16121f?style=for-the-badge&logo=php&logoColor=white">
   <img alt="Java" src="https://img.shields.io/badge/Java-16121f?style=for-the-badge&logo=openjdk&logoColor=white">
-  <br>
-  <img alt="React" src="https://img.shields.io/badge/React-16121f?style=for-the-badge&logo=react&logoColor=white">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-16121f?style=for-the-badge&logo=nextdotjs&logoColor=white">
-  <img alt="Angular" src="https://img.shields.io/badge/Angular-16121f?style=for-the-badge&logo=angular&logoColor=white">
-  <img alt="Vite" src="https://img.shields.io/badge/Vite-16121f?style=for-the-badge&logo=vite&logoColor=white">
-  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind-16121f?style=for-the-badge&logo=tailwindcss&logoColor=white">
-  <img alt="Three.js" src="https://img.shields.io/badge/Three.js-16121f?style=for-the-badge&logo=threedotjs&logoColor=white">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-16121f?style=for-the-badge&logo=nodedotjs&logoColor=white">
-  <img alt="Express" src="https://img.shields.io/badge/Express-16121f?style=for-the-badge&logo=express&logoColor=white">
-  <br>
-  <img alt="Tokio" src="https://img.shields.io/badge/Tokio-16121f?style=for-the-badge&logo=tokio&logoColor=white">
-  <img alt="wgpu" src="https://img.shields.io/badge/wgpu-16121f?style=for-the-badge&logo=webgpu&logoColor=white">
-  <img alt="SurrealDB" src="https://img.shields.io/badge/SurrealDB-16121f?style=for-the-badge&logo=surrealdb&logoColor=white">
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-16121f?style=for-the-badge&logo=mysql&logoColor=white">
-  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-16121f?style=for-the-badge&logo=sqlite&logoColor=white">
-  <img alt="Prisma" src="https://img.shields.io/badge/Prisma-16121f?style=for-the-badge&logo=prisma&logoColor=white">
-  <img alt="TypeORM" src="https://img.shields.io/badge/TypeORM-16121f?style=for-the-badge&logo=typeorm&logoColor=white">
-  <img alt="discord.js" src="https://img.shields.io/badge/discord.js-16121f?style=for-the-badge&logo=discorddotjs&logoColor=white">
-  <br>
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-16121f?style=for-the-badge&logo=docker&logoColor=white">
-  <img alt="Caddy" src="https://img.shields.io/badge/Caddy-16121f?style=for-the-badge&logo=caddy&logoColor=white">
-  <img alt="Nginx" src="https://img.shields.io/badge/Nginx-16121f?style=for-the-badge&logo=nginx&logoColor=white">
-  <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-16121f?style=for-the-badge&logo=cloudflare&logoColor=white">
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-16121f?style=for-the-badge&logo=githubactions&logoColor=white">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-16121f?style=for-the-badge&logo=linux&logoColor=white">
-  <img alt="Git" src="https://img.shields.io/badge/Git-16121f?style=for-the-badge&logo=git&logoColor=white">
 </p>
 
 ## GitHub activity
